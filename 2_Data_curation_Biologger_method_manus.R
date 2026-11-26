@@ -304,8 +304,6 @@ unique(d.heartrate$location)
 unique(d.tagging$surgeon)
 unique(d.heartrate$location)
 
-## Summary of tagged eel per tagging event:
-
 
 
 ## Combine with heart-rate data:
